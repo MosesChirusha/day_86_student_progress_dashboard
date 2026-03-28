@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack — Student Progress Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <div class="student-info">
+                <h1>Student Progress Report</h1>
+                <p>Term 1, 2026 | Grade 10-B</p>
+            </div>
+            <div class="gpa-badge">
+                <span class="label">Current GPA</span>
+                <span class="value" id="gpa-val">3.8</span>
+            </div>
+        </header>
+
+        <main class="grid">
+            <section class="card data-entry">
+                <h3>Update Grades</h3>
+                <div class="input-group">
+                    <label>Mathematics</label>
+                    <input type="number" id="math" value="85" max="100">
+                </div>
+                <div class="input-group">
+                    <label>Science</label>
+                    <input type="number" id="science" value="92" max="100">
+                </div>
+                <div class="input-group">
+                    <label>English</label>
+                    <input type="number" id="english" value="78" max="100">
+                </div>
+                <div class="input-group">
+                    <label>History</label>
+                    <input type="number" id="history" value="88" max="100">
+                </div>
+                <button onclick="updateCharts()">Sync Dashboard</button>
+            </section>
+
+            <section class="card viz-section">
+                <h3>Subject Competency (Radar)</h3>
+                <canvas id="radarChart" width="400" height="400"></canvas>
+            </section>
+
+            <section class="card trend-section">
+                <h3>Term Progress Trend</h3>
+                <canvas id="lineChart" width="600" height="200"></canvas>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
